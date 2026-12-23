@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Christmas Magic</title>
+
+<style>
+body {
+    background: black;
+    color: white;
+    text-align: center;
+    font-family: cursive;
+    padding-top: 100px;
+}
+
+h1 { color: gold; }
+
+input, button {
+    padding: 12px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+button {
+    background: gold;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎄 Merry Christmas 🎄</h1>
+
+<p>Someone made a little surprise for you ❤️</p>
+
+<input id="name" placeholder="Enter your name">
+
+<br>
+
+<button onclick="surprise()">Unlock Your Gift 🎁</button>
+
+<h2 id="result"></h2>
+
+<script>
+function surprise() {
+    let name = document.getElementById("name").value;
+
+    if (!name.trim()) {
+        alert("Please enter your name!");
+        return;
+    }
+
+    document.getElementById("result").innerHTML =
+    "Merry Christmas, " + name +
+    "! ❤️<br>May your life always be filled with love, laughter and happiness! 🎅";
+}
+</script>
+
+</body>
+</html>
